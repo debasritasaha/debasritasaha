@@ -86,8 +86,8 @@ Java Developer • Manual Tester • DevOps Enthusiast
 
 ## 📫 Connect with Me
 
-- LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
-- Email: your-email@example.com
+- LinkedIn: https://www.linkedin.com/in/debasrita-saha-ba68652b1/
+- Email: sahadebasrita379@gmail.com
 
 ---
 
